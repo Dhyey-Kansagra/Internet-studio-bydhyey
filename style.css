@@ -89,59 +89,110 @@ header {
 
 /* ********************************section************************* */
 
-.one {
-    font-size: 40px;
-    text-align: center;
-    padding: 40px 0;
+.features {
+    padding: 75px 0;
+}
+
+.features h2 {
     color: #082c4e;
-}
-
-.box {
-    display: flex;
-    width: 100%;
-    text-align: left;
-}
-
-.allbox {
-    width: 20%;
-    padding: 20px;
-    /* margin: 0 25px; */
-}
-
-.box-1,
-.box-2,
-.box-3,
-.box-4,
-.box-5 {
-
-    width: 100%;
-    background-color: #1ea0e6;
-}
-
-.box-1,
-.box-5 {
-    background-color: #ff6f7d;
-}
-
-.box-2 {
-    background-color: #ffcf00;
-}
-
-.box-3 {
-    background-color: #1fa2e0;
-}
-
-.box-4 {
-    background: #f3ebe4;
-}
-
-.box .small {
+    text-align: center;
+    font-weight: bold;
     font-size: 50px;
+    font-family: 'DM Sans', sans-serif;
 }
 
-.box p {
+.fea-con {
+    display: flex;
+    margin-top: 50px;
+
+}
+
+.card {
+    width: 20%;
+    padding: 0 20px;
+}
+
+.card1 {
+    background-color: #FE6571;
+    color: #082c4e;
+    text-align: left;
+    padding: 40px;
+    width: 100%;
+
+}
+
+.card2 {
+    background-color: #ffcc00;
+    color: #082c4e;
+    text-align: left;
+    padding: 40px;
+    width: 100%;
+}
+
+.card3 {
+    background-color: #22a5e5;
+    color: #082c4e;
+    text-align: left;
+    padding: 40px;
+    width: 100%;
+}
+
+.card4 {
+    background-color: #f2eae2;
+    color: #082c4e;
+    text-align: left;
+    padding: 40px;
+    width: 100%;
+}
+
+.card5 {
+    background-color: #fe6571;
+    color: #082c4e;
+    text-align: left;
+    padding: 40px;
+    width: 100%;
+}
+
+.card5 i,
+.card1 i,
+.card2 i,
+.card3 i,
+.card4 i {
+    font-size: 70px;
+}
+
+.card5 h4,
+.card1 h4,
+.card2 h4,
+.card3 h4,
+.card4 h4 {
+    padding: 30px 0 20px 0;
+    font-weight: 100;
+    font-size: 35px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.card5 p,
+.card1 p,
+.card2 p,
+.card3 p,
+.card4 p {
+
+    font-weight: 100;
     font-size: 20px;
-    padding: 9px 0;
+    padding-bottom: 20px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.card5 a,
+.card1 a,
+.card2 a,
+.card3 a,
+.card4 a {
+    color: #082c4e;
+    text-decoration: none;
+    font-size: 17px;
+    font-family: 'DM Sans', sans-serif;
 }
 
 /* *************next div*************** */
